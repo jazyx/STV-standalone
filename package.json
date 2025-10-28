@@ -1,14 +1,17 @@
 {
-  "name": "vite-react-express",
+  "name": "stv-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
   "dependencies": {
     "cookie-session": "^2.1.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.21.1",
-    "jsonwebtoken": "^9.0.2"
-  },
-  "scripts": {
-    "start": "nodemon server.js"
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0"
   },
   "keywords": [
     "vite",
@@ -17,5 +20,5 @@
   ],
   "author": "blackslate",
   "license": "MIT",
-  "description": ""
+  "description": "Learn a new language by watching films"
 }

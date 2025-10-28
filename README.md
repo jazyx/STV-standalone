@@ -1,63 +1,15 @@
-# Vite-React-Express #
+# STV standalone: Subtitles and Transcripts for Video #
 
-Proof-of-concept of a Vite React site served by an Express Backend.
+An Express server used to host a React app to show videos from YouTube, with the ability to show subtitles and a full transcript in the original language or another language of your choice.
 
-This `backend/` directory contains the following files:
+The list of films available on YouTube for which SRT (subtitle) files have been found is stored in a database on the server.
 
-├── This `README.md` file
-│
-├── LICENSE
-│
-├── .env               (which you must create yourself)
-├── .git
-├── .gitignore
-│
-├── node_modules/      (will be created when you run `npm i`)
-│
-├── controllers
-│   ├── index.js
-│   └── ping.js
-│
-├── middleware
-│   ├── index.js
-│   ├── jwToken.js
-│   └── serveCookie.js
-│
-├── public             (populated by `npm run publish`)
-│   ├── assets
-│   │   ├── index-CqwqLku9.js
-│   │   └── index-DJaG3xuZ.css
-│   ├── index.html
-│   └── vite.svg
-│
-├── router.js
-├── server.js
-│
-├── package-lock.json
-└── package.json
+Future versions may allow you to add your own subtitled films to the database.
 
-## HOUSEKEEPING
+You can see this server in action [here](https://stv.jazyx.com/).
 
-**During development, for simplicity, I got you to save all your scripts at the root of the `backend/` directory. Here, I have done some housekeeping. For tidiness, I have moved them into separate sub-directories. I have also used `index.js` files at the root of each sub-directory to simplify access to functions in one script from another.**
+## Frontend
 
-## 
+The React frontend is developed separately. You can find its repo [here](https://github.com/jazyx/STV-frontend).
 
-During development, this `backend/` folder should be inside a parent folder containing the following contents:
-
-.
-├── backend/
-├── frontend/
-├── package.json
-└── publish.sh
-
-You will create your React frontend in the `frontend/` folder, and then run `npm run publish` to copy the static files produces by `vite build` into the `backend/public/` folder.
-
-When you deploy your site, you will need to:
-1. Create a Git repository in this `backend/` directory
-2. Ensure that the `public/` folder contains the latest files
-3. Commit your changes
-4. Push to a remote repository on GitHub
-5. Create a Web Service on Render.com
-6. Connect your Web Service to your GitHub repository
-7. Enter your custom `.env` variables
-8. Start the Web Service.
+You can find a tutorial on how to serve a React frontend with Express [here](https://merncraft.github.io/vite-react-express/). This backend was created using the techniques described in the tutorial.

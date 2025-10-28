@@ -11,7 +11,7 @@ const { getToken } = require('./jwToken')
 const serveCookie = (req, res, next) => {
   const { path } = req
   
-  if ( path === "/" || path === "index.html" ) {
+  if ( path === "/" || path === "/index.html" ) {
     // The request is for the static index.html page at the origin
     const host = req.headers.host // includes the port
     const regex = `^https?:\/\/${host}/`

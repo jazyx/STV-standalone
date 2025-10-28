@@ -5,7 +5,8 @@
 const serveCookie = require('./serveCookie.js')
 const { getToken, checkPass} = require('./jwToken.js')
 
-module.exports = {
+
+module.exports = {  
   serveCookie,
   getToken,
   checkPass
